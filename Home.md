@@ -1,2 +1,2 @@
 # Cite Documentation
-this is not my problem
+- view readme for installation instructions
